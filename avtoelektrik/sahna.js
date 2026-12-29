@@ -2,8 +2,9 @@ import { xabar } from '../umumiy/asos.js'
 
 const kalit = document.getElementById('kalit'), garaj = document.querySelector('.garaj')
 function oldir(h) { garaj.classList.toggle('yondi', h); kalit.setAttribute('aria-pressed', h); kalit.firstChild.textContent = h ? 'O‘chirish' : 'O‘t oldirish' }
-const ozi = setTimeout(() => oldir(true), 1800)
-kalit.onclick = () => { clearTimeout(ozi); oldir(!garaj.classList.contains('yondi')) }
+let bosildi = false // o'zi yonishi: yoniq surat yuklangach, foydalanuvchi hali bosmagan bo'lsa
+setTimeout(() => document.querySelector('.yoniq').decode().catch(() => {}).then(() => { if (!bosildi) oldir(true) }), 1800)
+kalit.onclick = () => { bosildi = true; oldir(!garaj.classList.contains('yondi')) }
 
 const Q = '#ff3b2f', S = '#ffb000', K = '#4aa3ff'
 const CH = [
