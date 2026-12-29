@@ -1,0 +1,26 @@
+:root{--qora:#0e0806;--cho:#ff5a1f;--suyak:#f1e4d1;--qon:#8f1717}
+body{font:400 18px/1.6 Manrope,system-ui,sans-serif;background:var(--qora);color:var(--suyak)}
+h1,h2,h3,.nom,.grad,.shkala{font-family:"Big Shoulders Display",Impact,sans-serif;font-weight:900;line-height:.92;text-transform:uppercase}
+.bosh{position:relative}.nom{font-size:28px}.tel{font-weight:700}
+.tugma{border-radius:0;font-weight:700}.asosiy{background:var(--cho);color:#1a0700}.asosiy:hover{background:#ff7a48}.ikkinchi{box-shadow:inset 0 0 0 2px currentColor}
+.tugmalar{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.olov{height:220vh}.ol-ich{position:sticky;top:0;height:100svh;overflow:hidden;background:var(--qora)}
+.ol-ich video{will-change:transform;object-position:30% 50%}.ol-ich::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#0e0806e6,#0e080600 70%),linear-gradient(0deg,var(--qora),#0e080600 30%)}
+.o-matn{z-index:1;position:absolute;left:0;right:0;top:100px;pointer-events:none}.o-matn h1{font-size:clamp(64px,11.5vw,190px)}.o-matn p{margin-top:14px;font-size:20px;font-weight:500}
+h2{font-size:clamp(52px,8.4vw,136px)}
+.daraja{background:var(--suyak);color:var(--qora);padding:100px 0}
+.dar-ich{display:grid;grid-template-columns:1.6fr 1fr;gap:40px;align-items:center}.kesma{position:relative;aspect-ratio:16/10;overflow:hidden}.kesma img{transition:opacity .25s linear;object-position:35% 50%}
+.grad{font-size:52px}.grad output{font-size:190px;font-variant-numeric:tabular-nums;color:var(--qon)}.dar-matn h3{font-size:54px;margin-top:4px}.dar-matn p:last-child{margin-top:14px;min-height:6em;max-width:36ch}
+#issiq{width:100%;height:56px;appearance:none;background:none;cursor:pointer}
+#issiq::-webkit-slider-runnable-track{height:14px;background:linear-gradient(90deg,#a3122a,#c43a4a 25%,#d98585 48%,#b98a72 70%,#6b4a37)}#issiq::-moz-range-track{height:14px;background:linear-gradient(90deg,#a3122a,#c43a4a 25%,#d98585 48%,#b98a72 70%,#6b4a37)}
+#issiq::-webkit-slider-thumb{appearance:none;width:26px;height:52px;margin-top:-19px;background:var(--qora);border:0}#issiq::-moz-range-thumb{width:26px;height:52px;background:var(--qora);border:0;border-radius:0}
+.shkala{display:grid;grid-template-columns:repeat(5,1fr);font-size:20px;text-align:center;font-weight:700}
+.gaz{display:grid;gap:8px;background:var(--qora);padding:8px 0}.gaz>video{width:100%;height:72vh;object-fit:cover}.gaz-ikki{display:grid;grid-template-columns:1.4fr 1fr;gap:8px}.gaz-ikki img{width:100%;height:440px;object-fit:cover}
+.band{background:var(--qon);padding:110px 0}.band-ich{display:grid;grid-template-columns:1fr 1.1fr;gap:60px;align-items:start}
+form{display:grid;grid-template-columns:1.4fr 1fr .8fr;gap:14px}label{display:grid;gap:6px;font-weight:700}input:not([type=range],[type=checkbox]){height:58px;padding:0 12px;border:0;background:#0000;border-bottom:3px solid var(--suyak);width:100%;color-scheme:dark;border-radius:0;font-size:20px}
+.bola{grid-column:1/-1;display:flex;align-items:center;gap:12px;min-height:48px}.bola input{width:24px;height:24px;accent-color:var(--cho)}
+.xabar{background:var(--qora);padding:30px;margin-top:22px}.xabar [data-matn]{font-size:20px}
+.oxir{padding:100px 0 40px;background:linear-gradient(0deg,#7a2507,var(--qora) 70%)}.aloqa{display:grid;grid-template-columns:1.5fr 1fr;gap:60px;margin-bottom:50px}.oxir h2{color:var(--cho);font-size:clamp(76px,13vw,210px)}.manzil{font-size:20px;margin:16px 0 8px}
+.jadval{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}.jadval th{text-align:left;font-weight:500}.jadval td{text-align:right;font-weight:700}.jadval th,.jadval td{padding:8px 0;border-bottom:1px solid #f1e4d140}
+.pastki{background:var(--qora)}
+@media(max-width:820px){.dar-ich,.band-ich,.aloqa,.gaz-ikki{grid-template-columns:1fr;gap:20px}.gaz-ikki{gap:8px}.grad output{font-size:120px}.dar-matn p:last-child{min-height:7em}.daraja,.band{padding:72px 0}.shkala{font-size:14px}.gaz>video{height:44vh}.gaz-ikki img{height:280px}form{grid-template-columns:1fr 1fr}form label:first-child{grid-column:1/-1}.o-matn{top:84px}}
